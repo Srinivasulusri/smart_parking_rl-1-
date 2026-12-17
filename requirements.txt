@@ -4,3 +4,4 @@ pillow
 qrcode
 reportlab
 matplotlib
+reportlab

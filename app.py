@@ -42,7 +42,7 @@ with st.sidebar:
         for k in keys:
             del st.session_state[k]
         st.session_state.page = "home"
-        st.experimental_rerun()
+        st.rerun()
 
 # render current page
 page = st.session_state.page
